@@ -1,0 +1,3 @@
+CREATE DATABASE IF NOT EXISTS sncf_idf;
+USE sncf_idf;
+SELECT DATABASE();
