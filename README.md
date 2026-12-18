@@ -7,14 +7,13 @@ Année universitaire 2026-2027
 
 ## 1. Présentation du projet
 
-Ce projet porte sur l'analyse du réseau Transilien à partir de données ouvertes.
+Ce projet porte sur l'analyse du réseau Transilien à partir de données ferroviaires.
 
 L'objectif est d'étudier la fréquentation des lignes, les arrêts desservis, les correspondances et les différentes catégories de transport à l'aide de SQL et de Python.
 
 ## 2. Organisation du projet
 
-- 01_Donnees : fichiers CSV utilisés.
-- 02_Scripts_SQL : création, importation, interrogation, vérification et optimisation de la base de données.
+- 02_Scripts_SQL : création, interrogation, vérification et optimisation de la base de données.
 - 03_Python : script d'analyse et graphiques.
 - requirements.txt : dépendances Python.
 
@@ -80,3 +79,35 @@ Les enregistrements fictifs introduits pour illustrer les opérations INSERT et 
 - Pandas
 - Matplotlib
 - MySQL Connector/Python
+
+
+## Rapports techniques
+
+- [Rapport en français](Transilien_Analyse_Portfolio_FR.pdf)
+- [Technical report in English](Transilien_Data_Analysis_Portfolio.pdf)
+
+## Visualisations des résultats
+
+### Fréquentation journalière par ligne
+
+![Fréquentation](03_Python/01_frequentation_lignes.png)
+
+### Nombre d'arrêts par ligne
+
+![Nombre d'arrêts](03_Python/02_nombre_arrets.png)
+
+### Fréquentation moyenne par catégorie
+
+![Catégories](03_Python/03_frequentation_categories.png)
+
+## Disponibilité des données
+
+Les données sources et les scripts d'importation ne sont pas inclus dans ce dépôt, leur licence de redistribution restant à vérifier.
+
+
+
+
+
+
+
+
